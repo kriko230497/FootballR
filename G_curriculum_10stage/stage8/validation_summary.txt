@@ -1,0 +1,12 @@
+============================================================
+  Validation: testing on 50 unseen scenarios
+  Training seeds: [1..20]
+  Validation seeds: [1000..1049]
+============================================================
+
+  Training fitness:   0.350 ± 0.477  (n=20)
+  Validation fitness: 0.100 ± 0.300  (n=50)
+  Goals scored:       5/50 (10%)
+
+  WARNING: Validation 71% lower than training → likely overfitting
+============================================================
